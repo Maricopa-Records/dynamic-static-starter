@@ -1,0 +1,3 @@
+{ "name":"dynamic-static-starter","version":"0.1.0","scripts":{
+ "build:site":"mkdir -p dist/data && echo '{\"title\":\"Menu\"}' > dist/data/menu.json && echo '{\"title\":\"Footer\"}' > dist/data/footer.json && node scripts/gen-manifest.js && echo '<!doctype html><title>Starter</title><h1>It works</h1>' > dist/index.html && cp public/.htaccess dist/.htaccess"
+}}
